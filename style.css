@@ -1,0 +1,149 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Norse';
+    src: url(font/Norsebold.otf);
+}
+@font-face {
+    font-family: 'Roboto';
+    src: url(font/Roboto-Regular.ttf);
+}
+body {
+    background-color: #faf7f7;
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+.logo {
+    width: 60px;
+    height: 80px;
+}
+.sidebar-container {
+    position: relative;
+}
+.sidebar-container > img {
+    height: 100vh;
+}
+.sidebar-body {
+    font-family: "Norse";
+    color: white;
+    font-weight: 500;
+    font-size:40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.473);
+    position: absolute;
+    top: 200px;
+    width: 100%;
+    height: 100px;
+}
+.author {
+    position: absolute;
+    bottom: 20px;
+    right: 120px;
+    text-align: center;
+    color: white;
+}
+
+/* Main styling */
+main {
+width: inherit;
+font-family: "Roboto";
+
+}
+.info{
+    margin-bottom: 10px;
+    display: inline-block;
+    padding: 20px;
+}
+.form-wrap{
+    background-color: #fff;
+    margin: 5px;
+    width: inherit;
+    padding: 20px;
+    box-shadow: 4px 8px 3px rgba(0, 0, 0, 0.1);
+}
+.form-subtitle {
+    font-weight: bold;
+}
+
+.info-title {
+    text-align: left;
+    font-size: 17px;
+    line-height: 1.4;
+    font-weight: bold;
+}
+.info-subtitle {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.input-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 1em;
+    padding-bottom: 10px;
+    padding-top: 20px;
+}
+
+input {
+    border: 1px solid rgba(0, 0, 0, 0.219);
+    width: 200px;
+    height: 23px;
+    outline: none;
+    border-radius: 5px;
+}
+input:focus {
+    border: 1px solid rgba(0, 0, 255, 0.507);
+}
+input[type=password]:focus {
+    border:1px solid red;
+}
+
+label {
+    font-size: 10px;
+    display: block;
+}
+.button-section {
+    padding: 20px;
+}
+button {
+    background-color: green;
+    margin-top: 20px;
+    border: none;
+    padding: 8px 10px;
+    color: white;
+    border-radius: .5em;
+    margin-bottom: 10px;
+}
+
+
+@media (max-width: 570px) {
+    .container {
+        display: flex;
+        flex-direction: column;
+    }
+    .info {
+        padding: 40px;
+        word-wrap: normal;
+    }
+    .form {
+       padding: 40px; 
+    }
+    .input-container {
+        display: flex;
+        flex-direction: column;
+    }
+    .info-subtitle{
+        margin-bottom: 10px;
+    }
+}
